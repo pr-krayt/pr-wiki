@@ -9,4 +9,97 @@ img{max-width:100%}.intro{display:flex;gap:25px;align-items:center}.intro img{wi
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover}.card b{display:block}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th{background:#285B78;color:#fff}th,td{border:1px solid #555;padding:6px 10px;text-align:left}
 details{background:#202020;margin:6px 0;padding:8px 12px;border-radius:4px}input{width:100%;box-sizing:border-box;padding:10px;background:#202020;color:#ddd;border:1px solid #383838}
-@media(max-width:600px){.intro{flex-direction:column}}
+@media (max-width: 600px) {
+    .intro {
+        flex-direction: column;
+    }
+
+    .video-grid,
+    .getting-started-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Project Reality Transmissions */
+.video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.video-grid .card {
+    padding: 10px;
+    text-decoration: none;
+    color: #ddd;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.video-grid .card:hover {
+    border-color: #285B78;
+    transform: translateY(-2px);
+}
+
+.video-grid .card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+.video-grid .card b {
+    color: #5FA6CF;
+    text-decoration: underline;
+}
+
+.video-grid .card:hover b {
+    color: #3DA0EC;
+}
+
+/* Getting Started */
+.getting-started-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.resource-card {
+    padding: 18px;
+    border-radius: 5px;
+    transition: border-color 0.2s ease;
+}
+
+.resource-card:hover {
+    border-color: #285B78;
+}
+
+.resource-card > b {
+    display: block;
+    font-size: 17px;
+    color: #eee;
+    padding-bottom: 10px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #383838;
+}
+
+.resource-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.resource-links li {
+    padding: 5px 0;
+    border-bottom: 1px solid #303030;
+}
+
+.resource-links li:last-child {
+    border-bottom: none;
+}
+
+.resource-links a {
+    text-decoration: none;
+    display: block;
+}
+
+.resource-links a:hover {
+    text-decoration: underline;
+}
