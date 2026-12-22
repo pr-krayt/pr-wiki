@@ -18,7 +18,7 @@ details{background:#202020;margin:6px 0;padding:8px 12px;border-radius:4px}input
     .getting-started-grid {
         grid-template-columns: 1fr;
     }
-}\
+}
 
 /* Project Reality Transmissions */
 .video-grid {
