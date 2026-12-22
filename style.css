@@ -3,7 +3,7 @@ a{color:#5FA6CF}a:hover{color:#3DA0EC}
 header{background:#202020;border-bottom:2px solid #285B78;padding:12px 20px}.home{font-weight:700;margin-right:24px}
 nav{display:inline}nav a{margin-right:14px;white-space:nowrap}
 main{max-width:1000px;margin:auto;padding:20px}h2{border-bottom:2px solid #285B78;padding-bottom:5px}
-img{max-width:100%}.intro{display:flex;gap:25px;align-items:center}.intro img{width:230px}
+img{max-width:100%}.intro{display:flex;gap:25px;align-items:center}.intro img{width:200px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
 .card{display:block;background:#202020;border:1px solid #383838;border-radius:4px;padding:10px}.card:hover{border-color:#285B78}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover}.card b{display:block}
