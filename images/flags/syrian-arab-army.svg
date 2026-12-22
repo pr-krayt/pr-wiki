@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="319.50001278000053" height="213" viewBox="20.249993609999734 6 319.50001278000053 213" xml:space="preserve">
+<desc>Created with Fabric.js 5.3.0</desc>
+<defs>
+<clipPath id="CLIPPATH_0" >
+	<rect transform="matrix(0.3550000142 0 0 0.3550000007 180 112.50000021)" x="-450" y="-300" rx="0" ry="0" width="900" height="600" />
+</clipPath>
+</defs>
+<g clip-path="url(#CLIPPATH_0)" >
+
+<g transform="matrix(0.3550000142 0 0 0.3550000007 180 112.5000001973)"  >
+<rect style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"  x="-450" y="-300" rx="0" ry="0" width="900" height="600" />
+</g>
+<g transform="matrix(0.3550000142 0 0 0.3550000007 180 77.0000001316)"  >
+<rect style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;"  x="-450" y="-200" rx="0" ry="0" width="900" height="400" />
+</g>
+<g transform="matrix(0.3550000142 0 0 0.3550000007 180 41.5000000658)"  >
+<rect style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(239,51,64); fill-rule: nonzero; opacity: 1;"  x="-450" y="-100" rx="0" ry="0" width="900" height="200" />
+</g>
+<g transform="matrix(3.1950001278 0 0 3.1950000059 126.8128328725 112.2802551969)"  >
+<path style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,150,57); fill-rule: nonzero; opacity: 1;"  transform=" translate(-9.05, -8.185)" d="M 9.05 0 L 11.08 6.25 L 17.66 6.25 L 12.34 10.12 L 14.37 16.37 L 9.05 12.51 L 3.73 16.37 L 5.76 10.12 L 0.44 6.25 L 7.02 6.25 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(3.1950001278 0 0 3.1950000059 233.1672871267 112.2802551969)"  >
+<path style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,150,57); fill-rule: nonzero; opacity: 1;"  transform=" translate(-9.05, -8.185)" d="M 9.05 0 L 11.08 6.25 L 17.66 6.25 L 12.34 10.12 L 14.37 16.37 L 9.05 12.51 L 3.73 16.37 L 5.76 10.12 L 0.44 6.25 L 7.02 6.25 Z" stroke-linecap="round" />
+</g>
+</g>
+</svg>
