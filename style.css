@@ -18,7 +18,8 @@ details{background:#202020;margin:6px 0;padding:8px 12px;border-radius:4px}input
     .getting-started-grid {
         grid-template-columns: 1fr;
     }
-}
+}\
+
 /* Project Reality Transmissions */
 .video-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -114,3 +115,36 @@ details{background:#202020;margin:6px 0;padding:8px 12px;border-radius:4px}input
 .socials .card:hover{color:#bbb;background:#252525;border-color:#5FA6CF;transform:translateY(-2px)}
 .socials .card img.icon{grid-row:1 / span 2;align-self:center;width:36px;margin:0 4px}
 .socials .card b{grid-column:2;color:#eee;font-size:17px}
+
+/* Banner behind the top of the page */
+body{position:relative}
+body::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:360px;
+  z-index:-1;
+  background:
+    linear-gradient(rgba(20,20,20,.35), #141414),
+    url("images/banner.png") center / cover no-repeat;
+}
+header{background:rgba(20,20,20,.7)}
+
+@media (max-width:600px){
+  body::before{height:240px}
+}
+
+/* Inner pages: same picture, faded out earlier */
+body:not(.front)::before{
+  background-image:
+    linear-gradient(rgba(20,20,20,.35), #141414 220px),
+    url("images/banner.png");
+}
+
+@media (max-width:600px){
+  body:not(.front)::before{
+    background-image:
+      linear-gradient(rgba(20,20,20,.35), #141414 160px),
+      url("images/banner.png");
+  }
+}
