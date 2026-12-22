@@ -103,3 +103,14 @@ details{background:#202020;margin:6px 0;padding:8px 12px;border-radius:4px}input
 .resource-links a:hover {
     text-decoration: underline;
 }
+
+/* Socials icons */
+.card img.icon{width:40px;aspect-ratio:1;object-fit:contain;margin-bottom:8px}
+
+/* Socials layout */
+.socials .card{display:grid;grid-template-columns:44px 1fr;column-gap:16px;align-content:center;
+  padding:18px 20px;border-radius:8px;color:#999;text-decoration:none;
+  transition:transform .15s,border-color .15s,background .15s}
+.socials .card:hover{color:#bbb;background:#252525;border-color:#5FA6CF;transform:translateY(-2px)}
+.socials .card img.icon{grid-row:1 / span 2;align-self:center;width:36px;margin:0 4px}
+.socials .card b{grid-column:2;color:#eee;font-size:17px}
