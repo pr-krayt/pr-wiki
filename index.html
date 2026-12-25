@@ -16,9 +16,16 @@
    Home | Project Reality Wiki
   </title>
   <link href="style.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="flags.css">
+  <script src="search.js" defer></script>
  </head>
  <body class="front">
   <header>
+	<div class="search">
+		<input type="search" id="site-search" placeholder="Search the wiki…  ( / )" autocomplete="off" aria-label="Search the wiki">
+			<ul id="search-results" hidden>
+			</ul>
+	</div>
    <a class="home" href="index.html">
     Project Reality Wiki
    </a>
