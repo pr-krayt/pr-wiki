@@ -170,3 +170,106 @@ main .whero {
   padding: 14px 22px;
   border: 1px solid #383838;
 }
+
+/* Featured Page of the Week card */
+.week-card {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 20px;
+  align-items: center;
+  background: #202020;
+  border: 1px solid #383838;
+  border-radius: 6px;
+  padding: 14px;
+  text-decoration: none;
+  color: #ddd;
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+.week-card:hover {
+  border-color: #5FA6CF;
+  transform: translateY(-2px);
+}
+
+.week-media {
+  height: 150px;
+  background: #181818;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.week-media.is-weapon {
+  background: radial-gradient(ellipse at center, #525d68 0%, #343b42 75%, #262b30 100%);
+}
+
+.week-media.is-map {
+  padding: 0;
+}
+
+.week-media img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.week-media.is-weapon img {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .55)) drop-shadow(0 0 1px rgba(255, 255, 255, .18));
+}
+
+.week-media.is-map img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.week-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.week-badge {
+  align-self: flex-start;
+  background: #285B78;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+.week-body b {
+  font-size: 22px;
+  color: #eee;
+}
+
+.week-card:hover .week-body b {
+  color: #3DA0EC;
+}
+
+.week-meta {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.week-cta {
+  color: #5FA6CF;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .week-card {
+    grid-template-columns: 1fr;
+  }
+  .week-media {
+    height: 160px;
+  }
+}
