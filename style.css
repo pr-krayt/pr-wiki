@@ -148,3 +148,25 @@ body:not(.front)::before{
       url("images/banner.png");
   }
 }
+
+/* Brighten weapon icon backdrops so dark silhouettes stay legible */
+main .wcard .wthumb,
+main .whero,
+main .wgallery figure {
+  background: radial-gradient(ellipse at center, #525d68 0%, #343b42 75%, #262b30 100%);
+  border-radius: 4px;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+main .wcard .wthumb img,
+main .whero img,
+main .wgallery img {
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .55)) drop-shadow(0 0 1px rgba(255, 255, 255, .18));
+}
+
+main .whero {
+  display: inline-block;
+  padding: 14px 22px;
+  border: 1px solid #383838;
+}
